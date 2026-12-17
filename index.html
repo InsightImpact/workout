@@ -348,7 +348,7 @@
 'use strict';
 const KEY = 'workout-tracker-v1';
 const SKIP_KEY = 'workout-tracker-skip';  /* 사용자가 비운 날짜 — SEED가 되살리지 않는다 */
-const BUILD = '2026-12-14.2';  /* 배포할 때마다 올린다 — 캐시 감지용 */
+const BUILD = '2026-12-18.1';  /* 배포할 때마다 올린다 — 캐시 감지용 */
 const PRESET_GROUPS = [
   ['🦵 하체', ['백스쿼트','고블릿 스쿼트','레그프레스','레그컬','레그익스텐션','루마니안 데드리프트','데드리프트','런지','덤벨런지','힙쓰러스트','힙 어브덕션','카프레이즈']],
   ['🫁 가슴', ['벤치프레스','인클라인 벤치프레스','팩덱 플라이','케이블 크로스오버','딥스']],
@@ -1372,7 +1372,7 @@ const LB = 0.45359237, BAR_KG = 20, PLATES_LB = [45, 35, 25, 10, 5, 2.5];
 function plateMode(name) {
   if (/레그프레스/.test(name) && /누워|누운/.test(name) && !/한 다리/.test(name)) return 'sled';  /* Cybex 누운 LP: 썰매 0 가정, 원판 무게만 */
   if (/레그프레스|덤벨|머신|스미스|스플릿|불가리안/.test(name)) return null;
-  if (/벤치프레스|스쿼트|바벨/.test(name)) return 'bar';
+  if (/벤치프레스|스쿼트|바벨|데드리프트/.test(name)) return 'bar';
   if (/백익스텐션/.test(name)) return 'plate';
   return null;
 }
