@@ -348,7 +348,7 @@
 'use strict';
 const KEY = 'workout-tracker-v1';
 const SKIP_KEY = 'workout-tracker-skip';  /* 사용자가 비운 날짜 — SEED가 되살리지 않는다 */
-const BUILD = '2026-12-20.2';  /* 배포할 때마다 올린다 — 캐시 감지용 */
+const BUILD = '2026-12-20.3';  /* 배포할 때마다 올린다 — 캐시 감지용 */
 const PRESET_GROUPS = [
   ['🦵 하체', ['백스쿼트','고블릿 스쿼트','레그프레스','레그컬','레그익스텐션','루마니안 데드리프트','데드리프트','런지','덤벨런지','힙쓰러스트','힙 어브덕션','카프레이즈']],
   ['🫁 가슴', ['벤치프레스','인클라인 벤치프레스','팩덱 플라이','케이블 크로스오버','딥스']],
@@ -1143,17 +1143,7 @@ const SEED = {
     { name: '휴식 (횟수=분)', rest: 60, sets: [{w:0,r:0,done:false}] }
   ]},
   '2026-12-21': { exercises: [
-    { name: '아침 하체 · 저녁 삼겹살 약속 · 운동 후 체중 (주말 다음 날이라 높게 나와도 정상)', rest: 30, sets: [{w:0,r:1,done:false}] },
-    { name: '밴드 풀어파트 (워밍업)', rest: 30, sets: [{w:0,r:15,done:false},{w:0,r:15,done:false}] },
-    { name: '밴드 페이스풀 (워밍업)', rest: 30, sets: [{w:0,r:15,done:false},{w:0,r:15,done:false}] },
-    { name: '바벨 백스쿼트 — 101.6 고정 · 워밍업 가볍게 · 5회 깔끔하면 마지막 세트만 6회', rest: 180, sets: [{w:20,r:10,done:false},{w:42.7,r:5,done:false},{w:60.8,r:3,done:false},{w:76.7,r:3,done:false},{w:88.0,r:2,done:false},{w:101.6,r:5,done:false},{w:101.6,r:5,done:false},{w:101.6,r:5,done:false}] },
-    { name: '레그프레스 — 누워서 · 스쿼트 후라 2세트', rest: 150, sets: [{w:122.5,r:8,done:false},{w:186,r:8,done:false},{w:186,r:8,done:false}] },
-    { name: '시티드 레그컬', rest: 75, sets: [{w:45.5,r:12,done:false},{w:45.5,r:12,done:false},{w:45.5,r:12,done:false}] },
-    { name: '45도 백익스텐션 — 35 lb 원판', rest: 75, sets: [{w:15.9,r:12,done:false},{w:15.9,r:12,done:false}] },
-    { name: '오르막 빠르게 걷기 존2 마무리 — 여행·약속 대비 (횟수=분)', rest: 60, sets: [{w:0,r:20,done:false}] }
-  ]},
-  '2026-12-22': { exercises: [
-    { name: '아침 상체 A · 저녁 중식 약속 · 벤치 3세트에서 멈추기', rest: 30, sets: [{w:0,r:1,done:false}] },
+    { name: '아침 상체 A (주말 후 허리 뻣뻣 → 상체 먼저) · 저녁 삼겹살 약속 · 벤치 3세트에서 멈추기 · 운동 후 체중', rest: 30, sets: [{w:0,r:1,done:false}] },
     { name: '밴드 풀어파트 (워밍업)', rest: 30, sets: [{w:0,r:15,done:false},{w:0,r:15,done:false}] },
     { name: '밴드 페이스풀 (워밍업)', rest: 30, sets: [{w:0,r:15,done:false},{w:0,r:15,done:false}] },
     { name: '플랫 벤치프레스 — 60.8 · 첫 세트도 2회 남기기 · 휴식 3분 · 목표 10·9·8', rest: 180, sets: [{w:20,r:10,done:false},{w:42.7,r:8,done:false},{w:60.8,r:10,done:false},{w:60.8,r:9,done:false},{w:60.8,r:8,done:false}] },
@@ -1165,6 +1155,16 @@ const SEED = {
     { name: 'B1 레터럴레이즈 (B2와 슈퍼세트)', rest: 45, sets: [{w:6,r:15,done:false},{w:6,r:15,done:false}] },
     { name: 'B2 리버스 팩덱', rest: 45, sets: [{w:22.5,r:15,done:false},{w:22.5,r:15,done:false}] },
     { name: '가슴 스트레칭 — 양쪽 30초 (횟수=초)', rest: 30, sets: [{w:0,r:30,done:false},{w:0,r:30,done:false}] },
+    { name: '오르막 빠르게 걷기 존2 마무리 — 여행·약속 대비 (횟수=분)', rest: 60, sets: [{w:0,r:20,done:false}] }
+  ]},
+  '2026-12-22': { exercises: [
+    { name: '아침 하체 · 저녁 중식 약속 · 허리 확인 — 뻐근하면 스쿼트 99.4 또는 88.0, 백익스텐션 생략', rest: 30, sets: [{w:0,r:1,done:false}] },
+    { name: '밴드 풀어파트 (워밍업)', rest: 30, sets: [{w:0,r:15,done:false},{w:0,r:15,done:false}] },
+    { name: '밴드 페이스풀 (워밍업)', rest: 30, sets: [{w:0,r:15,done:false},{w:0,r:15,done:false}] },
+    { name: '바벨 백스쿼트 — 101.6 고정 · 워밍업 가볍게 · 5회 깔끔하면 마지막 세트만 6회', rest: 180, sets: [{w:20,r:10,done:false},{w:42.7,r:5,done:false},{w:60.8,r:3,done:false},{w:76.7,r:3,done:false},{w:88.0,r:2,done:false},{w:101.6,r:5,done:false},{w:101.6,r:5,done:false},{w:101.6,r:5,done:false}] },
+    { name: '레그프레스 — 누워서 · 스쿼트 후라 2세트', rest: 150, sets: [{w:122.5,r:8,done:false},{w:186,r:8,done:false},{w:186,r:8,done:false}] },
+    { name: '시티드 레그컬', rest: 75, sets: [{w:45.5,r:12,done:false},{w:45.5,r:12,done:false},{w:45.5,r:12,done:false}] },
+    { name: '45도 백익스텐션 — 35 lb 원판', rest: 75, sets: [{w:15.9,r:12,done:false},{w:15.9,r:12,done:false}] },
     { name: '오르막 빠르게 걷기 존2 마무리 — 여행·약속 대비 (횟수=분)', rest: 60, sets: [{w:0,r:20,done:false}] }
   ]},
   '2026-12-23': { exercises: [
