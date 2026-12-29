@@ -348,7 +348,7 @@
 'use strict';
 const KEY = 'workout-tracker-v1';
 const SKIP_KEY = 'workout-tracker-skip';  /* 사용자가 비운 날짜 — SEED가 되살리지 않는다 */
-const BUILD = '2026-12-29.2';  /* 배포할 때마다 올린다 — 캐시 감지용 */
+const BUILD = '2026-12-30.1';  /* 배포할 때마다 올린다 — 캐시 감지용 */
 const PRESET_GROUPS = [
   ['🦵 하체', ['백스쿼트','고블릿 스쿼트','레그프레스','레그컬','레그익스텐션','루마니안 데드리프트','데드리프트','런지','덤벨런지','힙쓰러스트','힙 어브덕션','카프레이즈']],
   ['🫁 가슴', ['벤치프레스','인클라인 벤치프레스','팩덱 플라이','케이블 크로스오버','딥스']],
@@ -1225,7 +1225,17 @@ const SEED = {
     { name: '트레드밀 오르막 걷기 — 선택 (횟수=분)', rest: 60, sets: [{w:0,r:10,done:false}] }
   ]},
   '2026-12-30': { exercises: [
-    { name: '여행 — 방콕 → 치앙마이 · 아침은 쉬기 · 걷기 1만 보 · 끼니마다 고기·생선·계란 먼저 (횟수=천 보)', rest: 60, sets: [{w:0,r:10,done:false}] }
+    { name: '아침 수코타이 짐 60분 · 3일 연속이라 가볍게 · 다리 없음 (어제 스쿼트 + 1만 보) · 가슴·어깨·팔 + 유산소 · 1~2회 남기기', rest: 30, sets: [{w:0,r:1,done:false}] },
+    { name: '트레드밀 빠르게 걷기 — 워밍업 (횟수=분)', rest: 30, sets: [{w:0,r:3,done:false}] },
+    { name: '케이블 페이스풀 — 워밍업', rest: 30, sets: [{w:0,r:15,done:false},{w:0,r:15,done:false}] },
+    { name: '플랫 덤벨 프레스 — 중립 그립 (12/28 인클라인과 다르게)', rest: 90, sets: [{w:22,r:10,done:false},{w:22,r:10,done:false},{w:22,r:10,done:false}] },
+    { name: '케이블 로우투하이 플라이 — 윗가슴', rest: 60, sets: [{w:15,r:15,done:false},{w:15,r:15,done:false},{w:15,r:15,done:false}] },
+    { name: 'B1 리버스 펙덱 (B2와 슈퍼세트)', rest: 45, sets: [{w:0,r:15,done:false},{w:0,r:15,done:false},{w:0,r:15,done:false}] },
+    { name: 'B2 덤벨 레터럴레이즈', rest: 45, sets: [{w:6,r:15,done:false},{w:6,r:15,done:false},{w:6,r:15,done:false}] },
+    { name: 'C1 케이블 컬 (C2와 슈퍼세트)', rest: 45, sets: [{w:0,r:12,done:false},{w:0,r:12,done:false}] },
+    { name: 'C2 케이블 트라이셉스 푸시다운', rest: 45, sets: [{w:0,r:12,done:false},{w:0,r:12,done:false}] },
+    { name: '행잉 니레이즈 또는 케이블 크런치', rest: 45, sets: [{w:0,r:12,done:false},{w:0,r:12,done:false}] },
+    { name: '트레드밀 오르막 걷기 존2 (횟수=분)', rest: 60, sets: [{w:0,r:15,done:false}] }
   ]},
   '2026-12-31': { exercises: [
     { name: '치앙마이 아침 야외 존2 러닝 — 08:00 가이드 투어 전 · 6시대 출발 · 구시가 해자 한 바퀴(약 6.5km) · 첫 km 9분대 · 141 넘으면 걷기 · 공기질(PM2.5) 나쁘면 생략 (횟수=분)', rest: 60, sets: [{w:0,r:30,done:false}] },
